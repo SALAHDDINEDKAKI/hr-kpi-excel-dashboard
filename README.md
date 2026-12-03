@@ -2,10 +2,21 @@
 
 An interactive HR analytics dashboard built entirely in Microsoft Excel, tracking core workforce metrics for a company of 200 employees using PivotTables, PivotCharts, and slicers — no external tools required to explore it.
 
-```mermaid
-flowchart LR
-    A[Raw data] --> B[Cleaning]
-```
+## Preview
+
+![Dashboard Preview](dashboard_preview.png)
+
+## Repository Structure
+hr-kpi-excel-dashboard/
+├── Dashboard/         
+│   └── dashboard_preview.png
+|         
+├── Excel/
+│   └── hr_employee_data.xlsx
+|
+├── pyproject.toml
+|
+└── README.md
 
 ## What this is
 
@@ -30,16 +41,14 @@ I wanted a project that showed Excel used the way an HR or People Ops team would
 
 ## How to explore it
 
-Open `hr_employee_data.xlsx` and go to the **Dashboard** sheet. Click through the department slicer to filter the salary chart, or check the **Raw Data** sheet to see the underlying records the dashboard pulls from.
+Open `/Excel/hr_employee_data.xlsx` and go to the **Dashboard** sheet. Click through the department slicer to filter the salary chart, or check the **Raw Data** sheet to see the underlying records the dashboard pulls from.
 
 ## Data
 
 Synthetic dataset of 200 employee records — department, job title, salary, hire/termination dates, and performance ratings. Built to be realistic enough to demonstrate real HR reporting questions, not pulled from any real company.
 
-## Preview
 
-![Dashboard Preview](dashboard_preview.png)
 
-## About me
+## Author
 
-Built by Salahddine Dkaki as part of a data analytics portfolio. Reach out on [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/).
+SALAHDDINE DKAKI --- [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/) | [GitHub](https://www.https://github.com/SALAHDDINEDKAKI/).
