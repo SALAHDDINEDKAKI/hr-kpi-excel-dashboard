@@ -42,7 +42,7 @@ I built a single-page dashboard the way an HR or People Ops team would use it da
 
 ## Data
 
-Synthetic dataset of 200 employee records — department, job title, salary, hire/termination dates, and performance ratings. Built to be realistic enough to demonstrate real HR reporting questions, not pulled from any real company.
+Synthetic dataset of 200 employee records, department, job title, salary, hire/termination dates, and performance ratings. Built to be realistic enough to demonstrate real HR reporting questions, not pulled from any real company.
 
 
 ## Repository Structure
