@@ -4,7 +4,7 @@ An interactive HR analytics dashboard built entirely in Microsoft Excel, trackin
 
 ## Preview
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Excel/dashboard_preview.png)
 
 ## Repository Structure
 hr-kpi-excel-dashboard/
