@@ -64,4 +64,4 @@ hr-kpi-excel-dashboard/
 
 ## Author
 
-SALAHDDINE DKAKI --> [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/) | [GitHub](github.com/SALAHDDINEDKAKI/).
+SALAHDDINE DKAKI --> [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/) | [GitHub](github.com/SALAHDDINEDKAKI).
