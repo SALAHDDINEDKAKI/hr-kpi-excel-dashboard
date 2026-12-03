@@ -2,6 +2,11 @@
 
 An interactive HR analytics dashboard built entirely in Microsoft Excel, tracking core workforce metrics for a company of 200 employees using PivotTables, PivotCharts, and slicers — no external tools required to explore it.
 
+```mermaid
+flowchart LR
+    A[Raw data] --> B[Cleaning]
+```
+
 ## What this is
 
 I wanted a project that showed Excel used the way an HR or People Ops team would actually use it day to day — not just formulas in a spreadsheet, but a single-page dashboard someone could open, filter by department, and pull real answers from without touching the raw data.
