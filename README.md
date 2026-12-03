@@ -2,11 +2,12 @@
 
 An interactive HR analytics dashboard built entirely in Microsoft Excel, tracking core workforce metrics for a company of 200 employees using PivotTables, PivotCharts, and slicers — no external tools required to explore it.
 
-## Preview
+## Dahsboard preview
 
 ![Dashboard Preview](Dashboard/dashboard_preview.png)
 
 ## Repository Structure
+```
 hr-kpi-excel-dashboard/
 ├── Dashboard/         
 │   └── dashboard_preview.png
@@ -17,6 +18,7 @@ hr-kpi-excel-dashboard/
 ├── pyproject.toml
 |
 └── README.md
+```
 
 ## What this is
 
