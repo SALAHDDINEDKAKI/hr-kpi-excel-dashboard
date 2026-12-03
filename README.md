@@ -14,7 +14,7 @@ I built a single-page dashboard the way an HR or People Ops team would use it da
 
 - Attrition of 22% means roughly 1 in 5 employees has left.
 - Enginnering earns about $28k more on average than Customer Support.
-- 90^of active employees are rated 3 or 4, so very few are at the extremes.
+- 90% of active employees are rated 3 or 4, so very few are at the extremes.
 
 ## KPIs tracked
 
