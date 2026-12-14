@@ -18,12 +18,12 @@ I built a single-page dashboard the way an HR or People Ops team would use it da
 
 ## KPIs tracked
 
-- **Total Headcount** — 156 active employees
-- **Attrition Rate** — 22.0%
-- **Average Tenure** — 5.8 years
-- **Gender Split** — 50.6% female / 49.4% male
-- **Average Salary by Department** — ranges from $44.3K (Customer Support) to $72.1K (Engineering), across 7 departments
-- **Performance Rating Distribution** — ratings 1–5, with the bulk of employees rated 3 (77) and 4 (63)
+- **Total Headcount**: 156 active employees
+- **Attrition Rate**: 22.0%
+- **Average Tenure**: 5.8 years
+- **Gender Split**: 50.6% female / 49.4% male
+- **Average Salary by Department**: ranges from $44.3K (Customer Support) to $72.1K (Engineering), across 7 departments
+- **Performance Rating Distribution**: ratings 1–5, with the bulk of employees rated 3 (77) and 4 (63)
 
 ## Tools & skills used
 
@@ -64,4 +64,4 @@ hr-kpi-excel-dashboard/
 
 ## Author
 
-SALAHDDINE DKAKI --> [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/) | [GitHub]([github.com/SALAHDDINEDKAKI](https://github.com/SALAHDDINEDKAKI)).
+SALAHDDINE DKAKI - [LinkedIn](https://www.linkedin.com/in/salahddinedkaki/) . [GitHub]([github.com/SALAHDDINEDKAKI](https://github.com/SALAHDDINEDKAKI)).
