@@ -56,8 +56,6 @@ hr-kpi-excel-dashboard/
 ├── Excel/
 │   └── hr_employee_data.xlsx
 |
-├── pyproject.toml
-|
 └── README.md
 
 ```
